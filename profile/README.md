@@ -36,12 +36,12 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <h3>Elaris Studio</h3>
       <p>Make posters and artwork in your browser.</p>
       <p><a href="https://studio.elarisbrowser.com/">Open Studio</a> · <a href="https://github.com/obliqueco/studio">Source</a></p>
     </td>
-    <td width="50%" valign="top">
+    <td width="423" valign="top">
       <h3>ObliqueOS</h3>
       <p>An experimental desktop operating system.</p>
       <p><a href="https://github.com/obliqueco/ObliqueOS">Source</a></p>

@@ -1,6 +1,6 @@
-<a href="https://www.obliqueco.com"><img align="left" width="55%" src="https://raw.githubusercontent.com/obliqueco/.github/main/profile/oblique-banner.png" alt="Oblique Co." /></a>
+<a href="https://www.obliqueco.com"><img align="left" width="55%" src="https://raw.githubusercontent.com/obliqueco/.github/main/profile/oblique-banner.png" alt="Oblique" /></a>
 
-<h3>Oblique Co.</h3>
+<h3>Oblique</h3>
 
 <p>We make open-source software. Our main project is Elaris, an independent web browser.</p>
 

@@ -13,14 +13,18 @@
 </p>
 
 <p>
-  Currently in early development, focusing on
-  macOS with Linux support in progress.
+  In public beta for macOS (Apple Silicon)
+  and Linux (x86-64 and ARM64).
 </p>
 
 <p>
-  <a href="https://github.com/PhotonBrowser/photon">Source</a>
+  <a href="https://www.elarisbrowser.com/">Website</a>
   ·
-  <a href="https://github.com/PhotonBrowser/photon/blob/main/CONTRIBUTING.md">Contribute</a>
+  <a href="https://github.com/obliqueco/elaris/releases">Download</a>
+  ·
+  <a href="https://github.com/obliqueco/elaris">Source</a>
+  ·
+  <a href="https://github.com/obliqueco/elaris/blob/main/CONTRIBUTING.md">Contribute</a>
 </p>
 
 <p>

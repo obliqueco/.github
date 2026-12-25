@@ -28,8 +28,8 @@
 </p>
 
 <p>
-  <a href="https://github.com/sponsors/elarisbrowser/">
-    <img src="https://img.shields.io/badge/Sponsor-ElarisBrowser-EA4AAA?logo=githubsponsors&logoColor=white&style=for-the-badge" alt="Sponsor ElarisBrowser" />
+  <a href="https://github.com/sponsors/obliqueco">
+    <img src="https://img.shields.io/badge/Sponsor-Oblique%20Co.-EA4AAA?logo=githubsponsors&logoColor=white&style=for-the-badge" alt="Sponsor Oblique Co." />
   </a>
 </p>
 
